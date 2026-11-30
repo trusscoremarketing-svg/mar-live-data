@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generated_at": "2026-11-28T07:45:00Z",
+  "generated_at": "2026-11-30T07:41:00Z",
   "sections": {
     "trusted-installer": {
       "groups": [
         {
           "id": "ti-status",
           "title": "Installer status",
-          "as_of": "2026-11-28T07:45:00Z",
+          "as_of": "2026-11-30T07:41:00Z",
           "cadence": "nightly",
           "items": [
             {
@@ -46,12 +46,12 @@
         {
           "id": "ti-month",
           "title": "This month",
-          "as_of": "2026-11-28T07:45:00Z",
+          "as_of": "2026-11-30T07:41:00Z",
           "cadence": "nightly",
           "items": [
             {
               "label": "TTIP applications",
-              "value": 19,
+              "value": 21,
               "fmt": "int",
               "sub": "form submissions since Nov 1"
             },
@@ -72,7 +72,7 @@
         {
           "id": "ti-co",
           "title": "Companies and SMS",
-          "as_of": "2026-11-28T07:45:00Z",
+          "as_of": "2026-11-30T07:41:00Z",
           "cadence": "nightly",
           "items": [
             {
@@ -108,7 +108,7 @@
         {
           "id": "sms-optins",
           "title": "SMS opt-ins",
-          "as_of": "2026-11-28T07:45:00Z",
+          "as_of": "2026-11-30T07:41:00Z",
           "cadence": "nightly",
           "items": [
             {
@@ -126,18 +126,18 @@
         {
           "id": "est-month",
           "title": "Estimator this month",
-          "as_of": "2026-11-28T07:45:00Z",
+          "as_of": "2026-11-30T07:41:00Z",
           "cadence": "nightly",
           "items": [
             {
               "label": "Estimator submissions",
-              "value": 727,
+              "value": 754,
               "fmt": "int",
               "sub": "since Nov 1"
             },
             {
               "label": "Estimator MQLs",
-              "value": 443,
+              "value": 457,
               "fmt": "int",
               "sub": "$3,000 and up"
             }
