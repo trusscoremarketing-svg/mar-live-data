@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "generated_at": "2026-11-30T07:41:00Z",
+  "generated_at": "2026-12-01T07:39:21Z",
   "sections": {
     "trusted-installer": {
       "groups": [
         {
           "id": "ti-status",
           "title": "Installer status",
-          "as_of": "2026-11-30T07:41:00Z",
+          "as_of": "2026-12-01T07:39:21Z",
           "cadence": "nightly",
           "items": [
             {
               "label": "Trusted Installer (Verified)",
-              "value": 976,
+              "value": 977,
               "fmt": "int",
               "sub": "people"
             },
@@ -24,7 +24,7 @@
             },
             {
               "label": "Prospect Installer",
-              "value": 4,
+              "value": 5,
               "fmt": "int",
               "sub": "people"
             },
@@ -46,38 +46,38 @@
         {
           "id": "ti-month",
           "title": "This month",
-          "as_of": "2026-11-30T07:41:00Z",
+          "as_of": "2026-12-01T07:39:21Z",
           "cadence": "nightly",
           "items": [
             {
               "label": "TTIP applications",
-              "value": 21,
+              "value": 0,
               "fmt": "int",
-              "sub": "form submissions since Nov 1"
+              "sub": "form submissions since Dec 1"
             },
             {
               "label": "New Verified",
-              "value": 51,
+              "value": 0,
               "fmt": "int",
-              "sub": "people since Nov 1"
+              "sub": "people since Dec 1"
             },
             {
               "label": "New Trial",
-              "value": 37,
+              "value": 0,
               "fmt": "int",
-              "sub": "people since Nov 1"
+              "sub": "people since Dec 1"
             }
           ]
         },
         {
           "id": "ti-co",
           "title": "Companies and SMS",
-          "as_of": "2026-11-30T07:41:00Z",
+          "as_of": "2026-12-01T07:39:21Z",
           "cadence": "nightly",
           "items": [
             {
               "label": "Verified companies",
-              "value": 987,
+              "value": 988,
               "fmt": "int",
               "sub": "accounts"
             },
@@ -108,12 +108,12 @@
         {
           "id": "sms-optins",
           "title": "SMS opt-ins",
-          "as_of": "2026-11-30T07:41:00Z",
+          "as_of": "2026-12-01T07:39:21Z",
           "cadence": "nightly",
           "items": [
             {
               "label": "SMS opt-ins",
-              "value": 103,
+              "value": 105,
               "fmt": "int",
               "sub": "leads and contacts, internal records excluded"
             }
@@ -126,18 +126,18 @@
         {
           "id": "est-month",
           "title": "Estimator this month",
-          "as_of": "2026-11-30T07:41:00Z",
+          "as_of": "2026-12-01T07:39:21Z",
           "cadence": "nightly",
           "items": [
             {
               "label": "Estimator submissions",
-              "value": 754,
+              "value": 1,
               "fmt": "int",
-              "sub": "since Nov 1"
+              "sub": "since Dec 1"
             },
             {
               "label": "Estimator MQLs",
-              "value": 457,
+              "value": 0,
               "fmt": "int",
               "sub": "$3,000 and up"
             }
