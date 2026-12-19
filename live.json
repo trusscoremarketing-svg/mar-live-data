@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-18T07:39:41Z",
+  "generated_at": "2026-12-19T07:39:46Z",
   "sections": {
     "trusted-installer": {
       "groups": [
         {
           "id": "ti-status",
           "title": "Installer status",
-          "as_of": "2026-12-18T07:39:41Z",
+          "as_of": "2026-12-19T07:39:46Z",
           "cadence": "nightly",
           "items": [
             {
@@ -18,19 +18,19 @@
             },
             {
               "label": "Trial Installer (Onboarded)",
-              "value": 162,
+              "value": 165,
               "fmt": "int",
               "sub": "people"
             },
             {
               "label": "Prospect Installer",
-              "value": 5,
+              "value": 3,
               "fmt": "int",
               "sub": "people"
             },
             {
               "label": "Non-Active",
-              "value": 495,
+              "value": 496,
               "fmt": "int",
               "sub": "people"
             },
@@ -46,12 +46,12 @@
         {
           "id": "ti-month",
           "title": "This month",
-          "as_of": "2026-12-18T07:39:41Z",
+          "as_of": "2026-12-19T07:39:46Z",
           "cadence": "nightly",
           "items": [
             {
               "label": "TTIP applications",
-              "value": 8,
+              "value": 9,
               "fmt": "int",
               "sub": "form submissions since Dec 1"
             },
@@ -63,7 +63,7 @@
             },
             {
               "label": "New Trial",
-              "value": 6,
+              "value": 8,
               "fmt": "int",
               "sub": "people since Dec 1"
             }
@@ -72,7 +72,7 @@
         {
           "id": "ti-co",
           "title": "Companies and SMS",
-          "as_of": "2026-12-18T07:39:41Z",
+          "as_of": "2026-12-19T07:39:46Z",
           "cadence": "nightly",
           "items": [
             {
@@ -83,7 +83,7 @@
             },
             {
               "label": "Trial companies",
-              "value": 163,
+              "value": 166,
               "fmt": "int",
               "sub": "accounts"
             },
@@ -95,7 +95,7 @@
             },
             {
               "label": "Trial opted in to SMS",
-              "value": 45,
+              "value": 48,
               "fmt": "int",
               "sub": "people"
             }
@@ -108,12 +108,12 @@
         {
           "id": "sms-optins",
           "title": "SMS opt-ins",
-          "as_of": "2026-12-18T07:39:41Z",
+          "as_of": "2026-12-19T07:39:46Z",
           "cadence": "nightly",
           "items": [
             {
               "label": "SMS opt-ins",
-              "value": 111,
+              "value": 112,
               "fmt": "int",
               "sub": "leads and contacts, internal records excluded"
             }
@@ -126,18 +126,18 @@
         {
           "id": "est-month",
           "title": "Estimator this month",
-          "as_of": "2026-12-18T07:39:41Z",
+          "as_of": "2026-12-19T07:39:46Z",
           "cadence": "nightly",
           "items": [
             {
               "label": "Estimator submissions",
-              "value": 373,
+              "value": 393,
               "fmt": "int",
               "sub": "since Dec 1"
             },
             {
               "label": "Estimator MQLs",
-              "value": 211,
+              "value": 223,
               "fmt": "int",
               "sub": "$3,000 and up"
             }
