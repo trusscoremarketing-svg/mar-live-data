@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generated_at": "2027-01-01T07:40:09Z",
+  "generated_at": "2027-01-02T07:40:09Z",
   "sections": {
     "trusted-installer": {
       "groups": [
         {
           "id": "ti-status",
           "title": "Installer status",
-          "as_of": "2027-01-01T07:40:09Z",
+          "as_of": "2027-01-02T07:40:09Z",
           "cadence": "nightly",
           "items": [
             {
@@ -46,7 +46,7 @@
         {
           "id": "ti-month",
           "title": "This month",
-          "as_of": "2027-01-01T07:40:09Z",
+          "as_of": "2027-01-02T07:40:09Z",
           "cadence": "nightly",
           "items": [
             {
@@ -72,7 +72,7 @@
         {
           "id": "ti-co",
           "title": "Companies and SMS",
-          "as_of": "2027-01-01T07:40:09Z",
+          "as_of": "2027-01-02T07:40:09Z",
           "cadence": "nightly",
           "items": [
             {
@@ -108,7 +108,7 @@
         {
           "id": "sms-optins",
           "title": "SMS opt-ins",
-          "as_of": "2027-01-01T07:40:09Z",
+          "as_of": "2027-01-02T07:40:09Z",
           "cadence": "nightly",
           "items": [
             {
@@ -126,18 +126,18 @@
         {
           "id": "est-month",
           "title": "Estimator this month",
-          "as_of": "2027-01-01T07:40:09Z",
+          "as_of": "2027-01-02T07:40:09Z",
           "cadence": "nightly",
           "items": [
             {
               "label": "Estimator submissions",
-              "value": 0,
+              "value": 19,
               "fmt": "int",
               "sub": "since Jan 1"
             },
             {
               "label": "Estimator MQLs",
-              "value": 0,
+              "value": 7,
               "fmt": "int",
               "sub": "$3,000 and up"
             }
